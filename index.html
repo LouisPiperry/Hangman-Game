@@ -22,6 +22,7 @@ h1{font-size:2.4rem;font-weight:800;margin:0;line-height:1}
 .seg button{background:transparent;min-width:0}
 .seg button[aria-pressed="true"]{background:var(--accent);color:var(--bg)}
 label{display:flex;gap:.4rem;align-items:center;cursor:pointer}
+.intro{font-size:1.1rem;max-width:36rem;margin:.75rem 0 0}
 .diffnote{color:var(--muted);margin:-.5rem 0 1rem;max-width:36rem}
 .stage{display:grid;grid-template-columns:minmax(9rem,13rem) 1fr;gap:1.5rem;align-items:center;background:var(--surface);border-radius:14px;padding:1.5rem}
 svg{width:100%;height:auto;stroke:var(--ink);stroke-width:5;stroke-linecap:round;fill:none}
@@ -49,6 +50,7 @@ button.act{background:var(--accent);color:var(--bg)}
 <body>
 <main>
 <header><h1>Hangman</h1><div class="best" id="best"></div></header>
+<p class="intro">Guess the hidden word one letter at a time before you run out of guesses. You start with 10. Wrong guesses build the gallows, and wrong vowels cost double, so pick your letters carefully. Stuck? Use help to reveal a letter, but it costs 3 guesses. Win with guesses to spare for a higher score, and try to beat your best on each difficulty.</p>
 <div class="bar">
   <div class="seg" role="group" aria-label="Difficulty">
     <button data-d="easy" aria-pressed="false">Easy</button>
